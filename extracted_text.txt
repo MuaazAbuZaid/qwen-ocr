@@ -1,0 +1,25 @@
+Muaaz Abu-Zaid
+Data Scientist (NLP & AI) | Electrical Engineer
+muaazabuzaid@gmail.com | 0168936687 - 0224709545 | 23 El Quodah city, Nasr city, Cairo, 11865, Egypt
+GitHub Profile | LinkedIn Profile
+PROFILE
+Data Scientist with ~3 years of hands-on experience in data sourcing, machine learning, and AI-driven automation, with a background in Electrical Engineering. Skilled in building end-to-end data pipelines, developing intelligent applications using AI APIs, and transforming complex data into actionable insights. Brings a strong engineering mindset to solving real-world data problems efficiently.
+PROFESSIONAL EXPERIENCE
+ZZData
+Data Scientist
+Cairo
+Nov2024 – Present
+• Data Sourcing and Collection: Designed and implemented automated pipelines to extract company and news data from public records, RSS feeds, and websites using tools like Google Alerts and web scraping techniques.
+• AI-Driven Application Development: Built desktop tools leveraging AI APIs for document translation, text analysis, and question answering, significantly reducing manual workload.
+• Process Automation: Streamlined operations by developing solutions that automate data transformation and integration workflows, such as merging and saving multilingual PDF documents.
+• Web Scraping & News Aggregation: Created applications to scrape and analyze news from various online sources, enhancing data comprehensiveness and timeliness for internal use.
+Epsilon AI
+Data Scientist
+Cairo
+Aug 2023 – May 2024
+• Manage and delivers the Training program materials to trainees in an engaging thought-provoking manner.
+Epsilon AI
+Data Scientist Intern
+Cairo
+Mar 2023 – July 2023
+• Utilized python to implement Supervised & Unsupervised Machine Learning techniques & other skills gained during Data Science Diploma in real world projects to see how the business could be improved through these techniques.
